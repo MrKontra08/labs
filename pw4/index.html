@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практична №4 — Онлайн-магазин</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <main>
+    <a href="../index.html">← До переліку робіт</a>
+    <h1>Онлайн-магазин</h1>
+    <p>Борик Ярослав, МТ-42. Демонстрація об'єктів та прототипного наслідування.</p>
+    <section aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Каталог</h2>
+      <div class="catalog">
+        <article><h3>Клавіатура</h3><p>Периферія · 750 грн</p><button data-product="0">Додати клавіатуру</button></article>
+        <article><h3>Миша</h3><p>Периферія · 350 грн</p><button data-product="1">Додати мишу</button></article>
+        <article><h3>Навушники</h3><p>Аудіо · 1200 грн</p><button data-product="2">Додати навушники</button></article>
+      </div>
+    </section>
+    <section>
+      <h2>Замовлення</h2>
+      <p>Товарів: <strong id="count">0</strong>. Сума: <strong id="total">0</strong> грн.</p>
+      <ul id="items"></ul>
+      <button id="checkout">Оформити замовлення (демо)</button>
+      <button id="reset" class="secondary">Очистити кошик</button>
+      <p id="notice" role="status"></p>
+    </section>
+    <section>
+      <h2>Замовлення покупця</h2>
+      <ul id="orders"></ul>
+    </section>
+    <section>
+      <h2>Результат тестового запуску</h2>
+      <pre id="output"></pre>
+    </section>
+  </main>
+</body>
+</html>
