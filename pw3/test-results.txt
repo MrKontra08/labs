@@ -1,0 +1,2 @@
+8/8 DOM-model checks passed: subscribe, unsubscribe, submit, reset, invalid form.
+Static checks passed: 6 sections, 6 navigation links, 3 local images with alt, labels, table (6 columns), assets, CSS features.

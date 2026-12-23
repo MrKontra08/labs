@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Trivia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link sr-only" href="#main">Skip to content</a>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="World Trivia home">World Trivia</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#trivia">Trivia</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#scores">Scores</a></li>
+          <li><a href="#subscribe">Subscribe</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home">
+      <h1>Curiosity has no borders.</h1>
+      <p>Discover remarkable facts about our planet, science and history.
+        Explore the topics, test your knowledge and compare your results.</p>
+      <a class="button" href="#trivia">Explore trivia</a>
+    </section>
+    <section id="trivia">
+      <h2>Trivia</h2>
+      <article id="geography" class="trivia-card">
+        <img src="images/geography.png" alt="Illustration of a globe and orbit">
+        <div><h3>Geography</h3><p>Which ocean is the largest on Earth?</p>
+          <details><summary>Show answer</summary><p>The Pacific Ocean.</p></details></div>
+      </article>
+      <article id="science" class="trivia-card">
+        <img src="images/science.png" alt="Illustration of Saturn and its rings">
+        <div><h3>Science</h3><p>Which planet is famous for its prominent rings?</p>
+          <details><summary>Show answer</summary><p>Saturn.</p></details></div>
+      </article>
+      <article id="history" class="trivia-card">
+        <img src="images/history.png" alt="Illustration of an ancient pyramid">
+        <div><h3>History</h3><p>Where are the pyramids of Giza located?</p>
+          <details><summary>Show answer</summary><p>Egypt.</p></details></div>
+      </article>
+    </section>
+    <section id="categories">
+      <h2>Categories</h2>
+      <ul class="category-list">
+        <li><a href="#geography">Geography</a></li>
+        <li><a href="#science">Science</a></li>
+        <li><a href="#history">History</a></li>
+      </ul>
+    </section>
+    <section id="scores">
+      <h2>Scores</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Sample leaderboard">
+        <table>
+          <caption>Sample leaderboard (illustrative data)</caption>
+          <thead><tr>
+            <th scope="col">Rank</th><th scope="col">Name</th>
+            <th scope="col">Score</th><th scope="col">Country</th>
+            <th scope="col">Category</th><th scope="col">Date</th>
+          </tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Yaroslav</td><td>980</td><td>Ukraine</td><td>Science</td><td>2026-12-22</td></tr>
+            <tr><td>2</td><td>Alex</td><td>920</td><td>Poland</td><td>History</td><td>2026-12-22</td></tr>
+            <tr><td>3</td><td>Sam</td><td>870</td><td>Canada</td><td>Geography</td><td>2026-12-22</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="subscribe">
+      <h2>Subscribe</h2>
+      <p>Try the Puzzle of the Day subscription demo.</p>
+      <button id="subscribe-button" class="pulse" type="button" aria-pressed="false">Subscribe to Puzzle of the Day</button>
+      <p id="subscribe-status" role="status"></p>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Have a question or suggestion? Try the contact form.
+        This demonstration does not send data to a server.</p>
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" required autocomplete="name">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit">Send message</button>
+      </form>
+      <p id="contact-status" role="status"></p>
+    </section>
+  </main>
+  <footer>
+    <p>World Trivia · Educational project by Yaroslav Boryk, MT-42</p>
+    <a href="../index.html">Back to course</a>
+  </footer>
+</body>
+</html>
